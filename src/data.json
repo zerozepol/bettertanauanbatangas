@@ -1668,5 +1668,97 @@
     "fee": "Ayon sa Tax Ordinance 2011-01 at assessment; hindi fixed fee.",
     "processingTime": "1 araw, ayon sa charter pp. 10–12; depende sa kumpletong requirements.",
     "period": "November 2026 Citizen’s Charter"
+  },
+  {
+    "id": 166,
+    "lgu": "tn",
+    "kind": "service",
+    "name": "Senior Citizen ID — bago, nawala o transferee",
+    "category": "Citizen’s Charter",
+    "description": "OSCA identification card para sa residente ng Tanauan na 60 taong gulang pataas.",
+    "source": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=560",
+    "documentUrl": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=560",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-11",
+    "period": "November 2026 Citizen’s Charter",
+    "requirements": [
+      "Para sa bagong ID: registration form na pirmado ng barangay Senior President; photocopy ng birth certificate; COMELEC certification; original barangay residency certificate; tig-isang 1×1 at 2×2 picture.",
+      "Kung nawala ang ID: kaparehong checklist, kasama ang original affidavit of loss.",
+      "Kung transferee: kaparehong checklist, kasama ang original certificate of cancellation mula sa dating OSCA."
+    ],
+    "steps": [
+      "Kunin at pakumpletuhin ang registration form mula sa barangay Senior President.",
+      "Isumite sa OSCA ang requirements para sa naaangkop na uri ng application.",
+      "Hintayin ang paggawa at pag-release ng senior citizen ID."
+    ],
+    "fee": "Walang bayad.",
+    "processingTime": "7 minuto sa charter: 5 minuto sa pagtanggap/paggawa at 2 minuto sa release.",
+    "note": "Charter pp. 560–562. Ang processing time ay oras ng serbisyo sa charter, hindi garantiya ng kabuuang oras kasama ang pila. Buod lamang; kumpirmahin ang kasalukuyang requirements sa tanggapan. Huwag mag-upload ng personal na dokumento sa community website na ito."
+  },
+  {
+    "id": 167,
+    "lgu": "tn",
+    "kind": "service",
+    "name": "Civil registry documents — certified true copy o transcribed copy",
+    "category": "Citizen’s Charter",
+    "description": "Request at release ng lokal na birth, marriage o death record sa City Civil Registrar; hiwalay ito sa pagkuha ng PSA-issued certificate.",
+    "source": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=527",
+    "documentUrl": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=527",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-11",
+    "period": "November 2026 Citizen’s Charter",
+    "requirements": [
+      "Valid ID ng document owner.",
+      "Authorization letter kung hindi ang document owner ang nagre-request.",
+      "Photocopy ng valid IDs ng owner at representative na may tatlong pirma, ayon sa checklist.",
+      "Official receipt mula sa Treasury para sa release."
+    ],
+    "steps": [
+      "Mag-request sa Civil Registry at ipaverify ang record; kumuha at sagutan ang verification slip.",
+      "Isumite ang verification slip at kunin ang order of payment.",
+      "Bayaran ang naaangkop na fee sa Treasury.",
+      "Isumite ang official receipt at kunin ang pirmadong requested document."
+    ],
+    "fee": "Transcribed copy/certification: ₱50 bawat copy; certified true copy: ₱10 bawat copy (p. 534).",
+    "processingTime": "Request stage: 23 minuto; release stage: 10 minuto. Hiwalay ang payment at pila.",
+    "note": "Charter pp. 527–539. May hindi magkatugmang window numbers sa table (Window 4 sa client step at Window 3 sa personnel column); kumpirmahin ang tamang window sa Civil Registry information desk. Buod lamang; kumpirmahin ang kasalukuyang requirements sa tanggapan. Huwag mag-upload ng personal na dokumento sa community website na ito."
+  },
+  {
+    "id": 168,
+    "lgu": "tn",
+    "kind": "service",
+    "name": "Business Permit Registration — renewal",
+    "category": "Citizen’s Charter",
+    "description": "Renewal application sa Business Permits, Licensing and Investment Office gamit ang city e-BPLS.",
+    "source": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=28",
+    "documentUrl": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=28",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-11",
+    "period": "November 2026 Citizen’s Charter",
+    "requirements": [
+      "Business name registration mula sa DTI/SEC/CDA (original ayon sa checklist).",
+      "Patunay ng paggamit ng location: lessor’s Mayor’s Permit at lease/MOA/owner consent kung hindi owned; tax declaration kung owned; tenancy certificate/award notice kung nasa mall o trading post.",
+      "Location sketch na may pinakamalapit na landmark.",
+      "Gross sales record: BIR Form 1701Q/2551Q, sworn statement ng previous-year gross sales o tax-exemption certification kung applicable.",
+      "Clearances mula sa Zoning/CPDO, CHO, CENRO, OBO at BFP.",
+      "Mayor’s permit number at scanned permit; scanned owner ID o authorization letter at representative ID na may tatlong pirma.",
+      "Maaaring may dagdag na requirements ayon sa uri ng negosyo: tingnan ang Annex A ng charter."
+    ],
+    "steps": [
+      "Mag-log in sa https://eservices.tanauancity.gov.ph at piliin ang RENEWAL.",
+      "Basahin ang instructions, kumpletuhin ang impormasyon at i-upload ang requirements; isumite ang application.",
+      "Bantayan ang email/e-service account. Kung ibinalik ang application, ayusin at i-upload muli ang hinihinging dokumento.",
+      "Kumpletuhin ang ancillary clearances at bayaran ang assessment sa Treasurer o available na online payment channel.",
+      "Hintayin ang email na ready na ang permit bago i-download/i-print o kunin ang physical copy sa BPLO."
+    ],
+    "fee": "Batay sa Tax Ordinance 2011-01 at assessment; may hiwalay na ancillary fees. Walang iisang fixed total.",
+    "processingTime": "2 araw at 10 minuto mula sa kumpletong requirements, ayon sa charter p. 33.",
+    "note": "Charter pp. 28–33. Kumpirmahin ang renewal deadline at available payment channels sa kasalukuyang advisory; walang deadline na ipinapalagay sa gabay na ito. Buod lamang; kumpirmahin ang kasalukuyang requirements sa tanggapan. Huwag mag-upload ng personal na dokumento sa community website na ito."
   }
 ]
