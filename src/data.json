@@ -752,15 +752,17 @@
     "lgu": "tn",
     "category": "Barangay",
     "description": "Barangay sa Tanauan City, Batangas.",
-    "source": "https://psa.gov.ph/classification/psgc/barangays/0401031000",
+    "source": "https://www.facebook.com/people/Sangguniang-Barangay-ng-Talaga/61553703398926/",
     "phone": "",
-    "email": "",
-    "address": "",
-    "note": "Pangalan at sakop na LGU lamang ang nasa source. Wala pang nakumpirmang barangay contact, address ng hall, o office hours.",
-    "reviewed": "2026-11-08",
+    "email": "barangaytalag9@gmail.com",
+    "address": "Purok 1, Talaga, Tanauan City, Batangas (public page address; eksaktong hall pin hindi pa verified)",
+    "note": "Email at page address na-check sa barangay-owned profile; walang published office hours sa visible profile. Hindi pa nasubukang i-email.",
+    "reviewed": "2026-12-12",
     "kind": "barangay",
     "referralUrl": "?view=office&q=Barangay%20Affairs#portal",
-    "referralLabel": "Barangay Affairs Office — humingi ng barangay referral (hindi direktang barangay contact)"
+    "referralLabel": "Barangay Affairs Office — humingi ng barangay referral (hindi direktang barangay contact)",
+    "publicPage": "https://www.facebook.com/people/Sangguniang-Barangay-ng-Talaga/61553703398926/",
+    "contactPurpose": "General barangay inquiry — email sa Sangguniang Barangay ng Talaga public page."
   },
   {
     "id": 101,
