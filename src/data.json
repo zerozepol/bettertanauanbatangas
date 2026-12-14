@@ -1762,5 +1762,92 @@
     "fee": "Batay sa Tax Ordinance 2011-01 at assessment; may hiwalay na ancillary fees. Walang iisang fixed total.",
     "processingTime": "2 araw at 10 minuto mula sa kumpletong requirements, ayon sa charter p. 33.",
     "note": "Charter pp. 28–33. Kumpirmahin ang renewal deadline at available payment channels sa kasalukuyang advisory; walang deadline na ipinapalagay sa gabay na ito. Buod lamang; kumpirmahin ang kasalukuyang requirements sa tanggapan. Huwag mag-upload ng personal na dokumento sa community website na ito."
+  },
+  {
+    "id": 169,
+    "lgu": "tn",
+    "kind": "service",
+    "name": "New business permit — Tanauan",
+    "category": "Gabay sa serbisyo",
+    "description": "Bagong business registration sa city e-BPLS; November 2026 charter.",
+    "source": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=19",
+    "documentUrl": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=19",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Original barangay clearance to operate at DTI/SEC/CDA business registration.",
+      "Proof of business location: lessor permit at lease/MOA/owner consent kung rented, tax declaration kung owned, tenancy certificate/award notice kung nasa mall.",
+      "Location sketch, capitalization evidence at Zoning/CHO/CENRO/OBO/BFP clearances.",
+      "Sector-specific requirements: tingnan ang buong pp. 20–23 at Annex A para sa regulated businesses."
+    ],
+    "steps": [
+      "Gumawa ng account sa https://eservices.tanauancity.gov.ph at piliin ang NEW APPLICATION.",
+      "Sagutan ang form, i-upload ang requirements at bantayan ang email/account para sa corrections at assessment.",
+      "Kumpletuhin ang ancillary clearances at bayaran ang assessment sa Treasurer o available online channel.",
+      "Hintayin ang email bago i-download/i-print o kunin ang permit at business plate sa BPLO."
+    ],
+    "fee": "Ayon sa Tax Ordinance 2011-01 at ancillary assessment; walang fixed total.",
+    "processingTime": "3 araw at 10 minuto mula sa kumpletong requirements sa charter.",
+    "note": "PDF pp. 19–27. Kumpirmahin ang requirements ayon sa business type at kasalukuyang payment channels. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
+  },
+  {
+    "id": 170,
+    "lgu": "tn",
+    "kind": "service",
+    "name": "Occupational permit — Tanauan walk-in",
+    "category": "Gabay sa serbisyo",
+    "description": "BPLO permit para sa workers/employees; November 2026 charter.",
+    "source": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=38",
+    "documentUrl": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=38",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Official Receipt at Community Tax Certificate.",
+      "Barangay clearance at Police/NBI clearance.",
+      "Drug test mula accredited laboratory at medical certificate/health card.",
+      "Mayor’s endorsement letter kung hindi residente ng Tanauan, ayon sa checklist."
+    ],
+    "steps": [
+      "Isumite ang requirements sa BPLO frontliner at kunin ang order of payment para sa occupational permit at Mayor’s Clearance.",
+      "Bayaran ang assessment; ihanda/ipakita ang official receipt.",
+      "Ipakita ang receipt sa BPLO releasing window, pumirma sa logbook at kunin ang permit."
+    ],
+    "fee": "Walang fee amount sa service table; kumpirmahin ang assessment bago magbayad.",
+    "processingTime": "1 oras sa charter: tig-30 minuto sa dalawang agency stages.",
+    "note": "PDF pp. 38–39. Ang order-of-payment stage at receipt ay kapwa nasa table; kumpirmahin ang eksaktong sequence at kasalukuyang fees sa BPLO. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
+  },
+  {
+    "id": 171,
+    "lgu": "tn",
+    "kind": "service",
+    "name": "Business retirement certificate — Tanauan",
+    "category": "Gabay sa serbisyo",
+    "description": "Certificate para sa pagsasara ng rehistradong negosyo; November 2026 charter.",
+    "source": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=15",
+    "documentUrl": "https://tanauancity.gov.ph/documents/Tanauan-City-Citizens-Charter.pdf#page=15",
+    "reviewed": "2026-12-14",
+    "requirements": [
+      "Barangay o mall certification of closure na may eksaktong cessation date at dahilan.",
+      "Notarized gross-sales certification/ITR para sa taon; latest Mayor’s Permit at larawan ng establishment.",
+      "Corporation: board resolution/secretary’s certificate ng closure.",
+      "Representative: authorization at ID copies ng owner/representative na may tatlong specimen signatures.",
+      "Sa release: original latest Mayor’s Permit o affidavit of loss."
+    ],
+    "steps": [
+      "Mag-log in/gumawa ng account sa city e-BPLS; ilagay ang Business ID/latest permit number at piliin ang retirement.",
+      "I-upload ang requirements, isumite at hintayin ang assessment; maaaring may scheduled inspection.",
+      "Bayaran ang assessed fees.",
+      "Isumite ang original permit o affidavit of loss, pumirma sa logbook at kunin ang retirement certificate."
+    ],
+    "fee": "Ayon sa Tax Ordinance 2011-01 at assessment; walang fixed amount sa table.",
+    "processingTime": "1 araw mula sa complete requirements ayon sa charter; inspection schedule maaaring hiwalay.",
+    "note": "PDF pp. 15–18. Kumpirmahin ang closure date, inspection at outstanding assessment sa BPLO. Buod lamang; kumpirmahin ang kasalukuyang requirements at assessment sa tanggapan. Huwag magsumite ng personal na dokumento dito.",
+    "phone": "",
+    "email": "",
+    "address": ""
   }
 ]
